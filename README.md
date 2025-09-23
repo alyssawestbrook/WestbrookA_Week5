@@ -1,10 +1,10 @@
 # WestbrookA_Week4 — Music Display Demo
 
-A small static music-display homepage that showcases three favorite songs. The project demonstrates building a clean, accessible frontend with HTML, CSS and JavaScript and a minimal audio player that plays local MP3 files.
+A small static music-display homepage that showcases my three favorite songs. The project demonstrates building a clean, accessible frontend with HTML, CSS and JavaScript and a minimal audio player that plays local MP3 files.
 
 Features
 - Displays album cover, song title, and artist for each track.
-- Client-side rendering of the track list from a JavaScript `songs` array.
+- Client-side contribution of the track list from a JavaScript `songs` array.
 - Simple player using a single `Audio` element: play/pause, switch tracks, and reset on end.
 
 Files
@@ -37,11 +37,6 @@ Usage
 - To change tracks or audio files, edit the `songs` array in `js/main.js` and update `img` or `src` to point to new files.
 
 Customization & Next Steps
-- Add a progress bar and time/duration display (`js/main.js` can expose `audio.currentTime` and `audio.duration`).
+- Add a progress bar with time/duration display (`js/main.js` can expose `audio.currentTime` and `audio.duration`).
 - Support loading a remote JSON file for the songs list.
-- Add keyboard shortcuts (spacebar play/pause) and accessibility improvements.
-
-License & Notes
-- This is a demo project for learning purposes.
-- Replace the sample audio and images with your own assets as needed.
-
+- Add keyboard shortcuts like spacebar for play/pause and orther easy access type improvements.

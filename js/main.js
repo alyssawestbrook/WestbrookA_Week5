@@ -83,7 +83,7 @@
 			});
 		});
 	});
-
+    
 	audio.addEventListener('ended', () => {
 		if (currentBtn) setPlaying(currentBtn, false);
 		currentBtn = null;
